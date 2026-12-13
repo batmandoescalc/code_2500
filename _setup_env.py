@@ -3,11 +3,7 @@
 Create a Python 3.14 virtual environment for this course repository.
 
 Usage:
-    python3.14 setup_python314_environment.py
-
-Optional:
-    python3.14 setup_python314_environment.py --venv discrete_math_env
-    python3.14 setup_python314_environment.py --python /path/to/python3.14
+    python3.14 _setup_env.py
 
 Standard-library modules (random, math, collections, fractions, re, itertools)
 are included with Python and do not need to be installed.
