@@ -1,2 +1,5 @@
 _2500_venv/*
 __pycache__
+
+.venv
+.vscode
